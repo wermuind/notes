@@ -13,6 +13,7 @@ const sidebar: SidebarsConfig[string] = [
       {type: 'doc', id: 'common/oop', label: 'ООП'},
       {type: 'doc', id: 'common/solid', label: 'Принципы SOLID'},
       {type: 'doc', id: 'common/tdd', label: 'Test Driven Development'},
+      {type: 'doc', id: 'common/linux', label: 'Linux'},
       {type: 'doc', id: 'common/bookmarks', label: 'Закладки'},
     ],
   },
