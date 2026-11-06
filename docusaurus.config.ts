@@ -15,13 +15,20 @@ const config: Config = {
   organizationName: 'wermuind', // GitHub username
   projectName: 'notes',         // GitHub repository name
 
-  onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  // Improve compatibility with the upcoming Docusaurus v4
+  future: {v4: true, faster: true},
 
   i18n: {
     defaultLocale: 'ru',
     locales: ['ru'],
   },
+  markdown: {
+    format: 'detect',
+    hooks: {onBrokenMarkdownLinks: 'throw', onBrokenMarkdownImages: 'throw'}
+  },
+  onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
+  onDuplicateRoutes: 'throw',
 
   presets: [
     [
@@ -37,6 +44,7 @@ const config: Config = {
         theme: {
           customCss: ['./src/css/custom.css', './src/css/mdx.css'],
         },
+        blog: false,
       } satisfies Options,
     ],
   ],

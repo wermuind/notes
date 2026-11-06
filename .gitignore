@@ -3,6 +3,7 @@ node_modules
 
 # Generated files
 .docusaurus
+.cache-loader
 
 # Build
 build
@@ -10,4 +11,5 @@ build
 # IDE
 .vs
 .vscode
+.zed
 .idea

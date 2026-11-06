@@ -11,7 +11,7 @@ import { CodeBlock } from '@site/src/components/code-block';
 `nullable`, множества `firstpos` и `lastpos` вычисляются для каждого _узла_
 дерева, а `followpos` вычисляется для каждой _позиции_.
 
-### Алгоритмы для nullable, firstpos и lastpos {#algorithms}
+### Алгоритмы для nullable, firstpos и lastpos {/* #algorithms */}
 
 A leaf labeled `ε`:
 ```
@@ -51,7 +51,7 @@ lastpos(n)  := lastpos(c1)
 При вычислении этих множеств рекурсия неприемлема, т.к. размер дерева
 может быть очень большим.
 
-### Алгоритм для followpos {#followpos-algorithm}
+### Алгоритм для followpos {/* #followpos-algorithm */}
 
 <CodeBlock theme={'fleet-dark'} tokens={[
   {"type": "keyword.js", "value": "for"},

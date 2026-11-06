@@ -45,7 +45,7 @@ import { CodeBlock } from '@site/src/components/code-block';
 работы или затрат по памяти. Для реальных примеров ДКА как правило получается
 очень большой, но моделирование НКА работает значительно медленнее.
 
-#### Пример ДКА на основе регулярного выражения: {#regex-dfa-example}
+#### Пример ДКА на основе регулярного выражения: {/* #regex-dfa-example */}
 
 <CodeBlock theme={'idea'} tokens={[
   {"type": "", "value": "BlockComment\n  : "},
@@ -59,7 +59,7 @@ import { CodeBlock } from '@site/src/components/code-block';
 
 ![Comment regex DFA](comment-regex-dfa.svg)
 
-### Процесс токенизации {#tokenization}
+### Процесс токенизации {/* #tokenization */}
 
 Для интерпретации, помимо таблицы переходов ДКА и начального состояния,
 необходима дополнительная информация про каждое принимающее состояние.

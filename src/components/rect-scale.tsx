@@ -10,7 +10,7 @@ const height = 360;
 const ratio = 2;
 
 export const RectScale = () => {
-  const ref = useRef<HTMLCanvasElement>();
+  const ref = useRef<HTMLCanvasElement>(undefined);
   const onMove = useRef(false);
 
   const [k, setK] = useState(1.5);
