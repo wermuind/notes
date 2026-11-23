@@ -48,14 +48,15 @@ const sidebar: SidebarsConfig[string] = [
     ],
   },
   {
-    type: 'category', label: 'JavaScript',
-    link: {type: 'doc', id: 'js/index'},
+    type: 'category', label: 'TypeScript',
+    link: {type: 'doc', id: 'ts/index'},
     items: [
-      {type: 'doc', id: 'js/standards', label: 'Стандарты языка'},
-      {type: 'doc', id: 'js/object', label: 'Object'},
-      {type: 'doc', id: 'js/iterator', label: 'Итераторы'},
-      {type: 'doc', id: 'js/regex', label: 'Регулярные выражения'},
-      {type: 'doc', id: 'js/jsdoc', label: 'JSDoc'},
+      {type: 'doc', id: 'ts/ecmascript', label: 'Стандарты ECMAScript'},
+      {type: 'doc', id: 'ts/tsconfig', label: 'TSConfig'},
+      {type: 'doc', id: 'ts/object', label: 'Object'},
+      {type: 'doc', id: 'ts/iterator', label: 'Итераторы'},
+      {type: 'doc', id: 'ts/regex', label: 'Регулярные выражения'},
+      {type: 'doc', id: 'ts/jsdoc', label: 'JSDoc'},
     ],
   },
   {

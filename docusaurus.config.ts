@@ -59,8 +59,7 @@ const config: Config = {
       title: 'Главная',
       logo: {src: 'img/logo.svg', alt: 'logo'},
       items: [
-        {type: 'doc', docId: 'cpp/index', label: 'C++'},
-        {type: 'doc', docId: 'js/index', label: 'JavaScript'},
+        {type: 'doc', docId: 'ts/index', label: 'TypeScript'},
         {label: 'GitHub', href: 'https://github.com/wermuind', position: 'right'},
       ],
     },
