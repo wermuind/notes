@@ -1,15 +1,12 @@
 # Dependencies
-node_modules
+/node_modules/
 
-# Generated files
-.docusaurus
-.cache-loader
+# Build artifacts
+/build/
+/.docusaurus/
 
-# Build
-build
-
-# IDE
-.vs
-.vscode
-.zed
-.idea
+# IDE and editor files
+/.vs/
+/.vscode/
+/.idea/
+/.zed/
