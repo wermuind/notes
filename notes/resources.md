@@ -1,38 +1,28 @@
-# Закладки
-
-## Общее {#common}
+# Полезные ссылки
 
 + [Summary of "Clean Code"](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29)
 + [Таблицы сложности алгоритмов](https://habr.com/ru/post/188010/)
-
-#### Рейтинги языков программирования {#language-ratings}
-
-+ https://www.tiobe.com/tiobe-index
-+ https://madnight.github.io/githut
++ https://superindex.app/best – рейтинг frontier-моделей ИИ
 
 ## Web {#web}
 
 + [Список всех тегов HTML5](https://html5book.ru/examples/html-tags.html)
 + [Keyboard Shortcuts: стандартные сочетания клавиш](https://www.w3schools.com/tags/ref_keyboardshortcuts.asp)
 + [Пример оформления цитаты](https://html5book.ru/examples/styling-quotes/demo-styling-quotes-9.html)
-+ [Галерея d3.js — примеры инфографики](https://observablehq.com/@d3/gallery)
-+ https://coolors.co — сервис для подроба цветов
++ [Галерея d3.js](https://observablehq.com/@d3/gallery) – примеры инфографики
++ https://lucide.dev/ – большая библиотека иконок
++ https://keepsimple.io/ru/uxcore – база знаний по UX
 
 ## C++ {#cpp}
 
-+ [Roadmap.sh / C++](https://roadmap.sh/cpp)
-+ [Хабр: Дорожная карта навыков разработчика C++](https://habr.com/ru/specials/726724)
++ https://roadmap.sh/cpp – дорожная карта по изучению C++
 + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
++ [Sandor Dargo's Blog](https://www.sandordargo.com)
 
 #### Ссылки на полезные ссылки {#awesome-cpp}
 
 + [Awesome C++](https://github.com/fffaraz/awesome-cpp)
 + [Awesome Modern C++](https://github.com/rigtorp/awesome-modern-cpp)
-
-#### Блоги {#cpp-blogs}
-
-+ [Sandor Dargo](https://www.sandordargo.com)
-+ [Ian Y.E. Pan](https://ianyepan.github.io)
 
 ## Компьютерная графика {#graphics}
 
@@ -71,20 +61,7 @@
 
 ## Приложения {#apps}
 
-#### Редакторы и IDE {#apps-dev}
-
-+ [VS Code](https://code.visualstudio.com) — редактор общего назначения
-+ [WebStorm](https://jetbrains.com/webstorm) — IDE для веб-разработки
-+ [CLion](https://jetbrains.com/clion) — IDE для C/C++
-+ [Zed](https://zed.dev) — быстрый редактор (пока недоступен для Windows)
-
-#### Дизайн {#apps-design}
-
-+ Adobe Photoshop — векторная графика
-+ Abode Illustrator — растровая графика
-
-#### Другое {#apps-other}
-
-+ [Obsidian](https://obsidian.md) — база знаний
-+ [Draw.io](https://drawio.com) — простой редактор схем/диаграмм
-+ [Postman](https://postman.com) — клиент для тестирования API
++ [Zed](https://zed.dev) – быстрый редактор с развитой поддержкой ИИ-инструментов
++ [VS Code](https://code.visualstudio.com) – редактор общего назначения от Microsoft
++ [WebStorm](https://jetbrains.com/webstorm) – продвинутая IDE для веб-разработки
++ [Obsidian](https://obsidian.md) – приложение для заметок и базы знаний

@@ -15,7 +15,6 @@ const sidebar: SidebarsConfig[string] = [
       {type: 'doc', id: 'common/tdd', label: 'Test Driven Development'},
       {type: 'doc', id: 'common/uri', label: 'URI'},
       {type: 'doc', id: 'common/linux', label: 'Linux'},
-      {type: 'doc', id: 'common/bookmarks', label: 'Закладки'},
     ],
   },
   {
@@ -111,6 +110,7 @@ const sidebar: SidebarsConfig[string] = [
       {type: 'doc', id: 'math/affine-transformation', label: 'Аффинные преобразования'},
     ],
   },
+  {type: 'doc', id: 'resources', label: 'Полезные ссылки'},
 ];
 
 export default {main: sidebar};

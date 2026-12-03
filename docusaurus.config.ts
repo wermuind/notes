@@ -56,10 +56,10 @@ const config: Config = {
       respectPrefersColorScheme: false,
     },
     navbar: {
-      title: 'Главная',
+      title: 'Notes',
       logo: {src: 'img/logo.svg', alt: 'logo'},
       items: [
-        {type: 'doc', docId: 'ts/index', label: 'TypeScript'},
+        {type: 'doc', docId: 'resources', label: 'Resources'},
         {label: 'GitHub', href: 'https://github.com/wermuind', position: 'right'},
       ],
     },

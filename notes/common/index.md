@@ -7,4 +7,3 @@
 + [ООП](oop.md)
 + [Принципы SOLID](solid.md)
 + [Test Driven Development](tdd.md)
-+ [Закладки](bookmarks.md)
